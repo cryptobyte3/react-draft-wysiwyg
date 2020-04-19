@@ -40,7 +40,8 @@
     "webpack": "^4.41.2",
     "webpack-dev-middleware": "^3.7.2",
     "webpack-hot-middleware": "^2.25.0",
-    "uglifyjs-webpack-plugin": "^2.2.0"
+    "uglifyjs-webpack-plugin": "^2.2.0",
+    "react-draft-wysiwyg": "1.14.4"
   },
   "repository": {
     "type": "git",
@@ -48,9 +49,9 @@
   },
   "scripts": {
     "clean": "rimraf static",
-    "build:webpack": "NODE_ENV=production webpack --mode production --config config/webpack.prod.config.js",
-    "build": "npm run clean && npm run build:webpack",
-    "start": "node config/server.dev.js"
+    "build:webpack": "node init && NODE_ENV=production webpack --mode production --config config/webpack.prod.config.js",
+    "build": "node init && npm run clean && npm run build:webpack",
+    "start": "node init && node config/server.dev.js"
   },
   "author": "Jyoti Puri",
   "license": "MIT",
